@@ -1,0 +1,5 @@
+{
+"short_name":"AudioPWA","name":"Lecteur Audio PWA",
+"start_url":"index.html","display":"standalone",
+"background_color":"#ffffff","theme_color":"#4b7bec"
+}
